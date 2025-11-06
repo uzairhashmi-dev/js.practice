@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>evant lisner</title>
+    <style>
+      h3 {
+        text-transform: capitalize;
+      }
+      #fileinp {
+        display: none;
+      }
+      #btn {
+        padding: 8px 4px;
+        background-color: rgb(77, 175, 120);
+        color: white;
+        border-radius: 5px;
+        text-align: center;
+        font-weight: 600;
+        width: 8rem;
+      }
+      #btn:hover {
+        background-color: rgb(38, 93, 62);
+      }
+      input {
+        display: block;
+        margin-top: 5px;
+        padding: 0;
+      }
+      .card {
+        border: 2px solid black;
+        display: inline-block;
+        border-radius: 10px;
+        max-width: 200px;
+        max-height: 150px;
+        padding: 5px;
+        align-content: center;
+      }
+      .card p {
+        font-size: 10px;
+        padding-top: 2px;
+      }
+      .comment{
+         padding: 7px 10px;
+        border: 2px solid grey;
+        margin-bottom: 10px;
+        border-radius: 5px;
+      }
+      .card h3 {
+        padding: 0;
+        margin: 0;
+      }
+      .card h5 {
+        padding: 0;
+        margin: 0;
+      }
+      .profile {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        overflow: hidden;
+      }
+      .input {
+        padding: 7px 10px;
+        border: 2px solid grey;
+        margin-bottom: 10px;
+        border-radius: 5px;
+      }
+      .fsubmit{
+         background-color: seagreen;
+        border: none;
+        padding-inline: 10px;
+        border-radius: 10px;
+        margin-left: 20px;
+        font-size: 1.5rem;
+        color: white;
+        height: 2.6rem;
+        margin-top: 5px;
+        margin-left: 0;
+      }
+      .profile img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+      }
+      #abcde {
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        background-color: black;
+        transition: all cubic-bezier(0.19, 1, 0.22, 1);
+      }
+      .lt {
+        text-decoration: line-through;
+      }
+      .a {
+        height: 18rem;
+        width: 80%;
+        background-color: aqua;
+        color: white;
+      }
+      .b {
+        height: 80%;
+        width: 80%;
+        background-color: rgb(1, 112, 112);
+      }
+      .c {
+        height: 80%;
+        width: 80%;
+        background-color: rgb(0, 0, 0);
+      }
+      .box {
+        height: 200px;
+        width: 300px;
+        border: 2px solid grey;
+        border-radius: 5px;
+      }
+      .box h1 {
+        padding-left: 5px;
+        font-size: 16px;
+      }
+      .counter {
+        padding: 10px 10px;
+        border: 2px solid grey;
+        margin-bottom: 10px;
+        border-radius: 5px;
+      }
+      .inp-text {
+        display: flex;
+      }
+      .add {
+        background-color: seagreen;
+        border: none;
+        padding-inline: 30px;
+        border-radius: 10px;
+        margin-left: 20px;
+        font-size: 1.5rem;
+        color: white;
+        height: 2.6rem;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="heading">apple</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi,
+      consectetur.
+    </p>
+    <input class="comment" type="text" placeholder="write a commet" />
+    <h3 id="device">select your device</h3>
+    <select class="select">
+      <option selected disabled>choose your device</option>
+      <option value="samsung">samsung</option>
+      <option value="oppo">oppo</option>
+      <option value="vivo">vivo</option>
+      <option value="iphone">iphone</option>
+    </select>
+    <br /><br />
+    <div id="main">
+      <input id="fileinp" type="file" />
+      <div id="btn"><span> upload file </span></div>
+    </div>
+    <form class="form">
+      <input class="input" type="text" placeholder="profile pick" />
+      <input class="input" type="text" placeholder="name" />
+      <input class="input" type="text" placeholder="accupation" />
+      <input class="input" type="text" placeholder="info" />
+      <input class="input fsubmit" type="submit" />
+    </form>
+    <!-- <div class="card">
+      <div class="profile">
+        <img src="https://images.unsplash.com/photo-1761169331195-e079523673c5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=387" alt="image">
+      </div>
+      <h3>uzair</h3>
+      <h5>creative coder</h5>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem, iure!
+      </p>
+    </div> -->
+    <!-- <div id="abcde"></div>mosemove css -->
+    <ul>
+      <li>apple</li>
+      <li>mango</li>
+      <li>banana</li>
+      <li>guava</li>
+      <li>kivi</li>
+    </ul>
+    <div class="a">
+      a
+      <div class="b">
+        b
+        <div class="c">
+          c
+          <button class="butn">click now</button>
+        </div>
+      </div>
+    </div>
+    <div class="inp-text">
+      <input class="counter" type="text" placeholder="text anything" />
+      <button class="add">Add</button>
+    </div>
+    <div class="box">
+      <h1><span class="span">Text</span></h1>
+    </div>
+    <script src="f&FV.js"></script>
+  </body>
+</html>
