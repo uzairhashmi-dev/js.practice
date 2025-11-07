@@ -124,9 +124,9 @@ let obj = {
 }; //is k andar arrow function se ni krty or na aik or function hoga
 obj.sayName(); //method k andar this ki value obj hoti hai
 //event handler
-document.querySelector(".h1").addEventListener("click", function () {
-  console.log((this.style.color = "red"));
-}); //jis py lisner lgtay hai vhi this hota hai
+// document.querySelector(".h1").addEventListener("click", function () {
+//   console.log((this.style.color = "red"));
+// }); //jis py lisner lgtay hai vhi this hota hai
 
 //class first letter always capital
 class This {
@@ -140,9 +140,37 @@ class This {
 // call aplly bind
 let object = {
   name: "harsh",
-  age:23
+  age: 23,
 };
 function aply() {
   console.log(this.name);
 }
-aply.call(object); 
+aply.call(object);
+
+//object orientedt oops
+//this constructor function to use with new
+function CreateBiscuit(name, price, quantity, company, catagory) {
+  this.name = name;
+  this.price = price;
+  this.quantity = quantity;
+  this.company = company;
+  this.catagory = catagory;
+}
+let biscuit1 = new CreateBiscuit("oreo", 20, 5, "cadbury", "chocolalte");
+let biscuit2 = new CreateBiscuit("oreo", 20, 5, "cadbury", "chocolalte");
+//humay seekhna hai factories bnana,matlab k app aik bar blue print do k har object kaisa dekhy ga or hum naye naye object k different bna paye gyyhi uper uepr sy kam hai oop may
+function Createpencil(name, price, color, company) {
+  this.name = name;
+  this.price = price;
+  this.color = color;
+  this.company = company; //this ki value function may window hoti hai butt new use kro to ni aik blank objecy hota hai
+  Createpencil.prototype.write = function (text) {
+    let h1 = document.createElement("h1");
+    h1.textContent = text;
+    h1.style.color = this.color;
+    document.body.append(h1);
+  };
+}
+// Createpencil.prototype.name = "hp";//this is use for prototype for using share it foe extra value to add all nw
+let pencil1 = new Createpencil("HP", 20, "grey", "hp"); //new mean blank object mean this is use for new
+let pencil2 = new Createpencil("HP", 20, "red", "hp"); //new mean blank object mean this is use for new
